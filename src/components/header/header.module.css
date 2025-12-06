@@ -1,0 +1,7 @@
+.logo{
+    width: 100vw;
+    height: 9vh;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 200px;
+}
