@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.welcomingBlock{
+    padding: 100px 15vw;
+    border-bottom-left-radius: 15vw;
+    background: linear-gradient(90deg, #21A0A0 40%, #FFF480 100%);
+}
+
+.welcomingBlock div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+
+h1{
+    font-family: KyivType Sans;
+    font-weight: 840;
+    font-size: 96px;
+    color: #FFF;
+}
+
+h4{
+    font-weight: 400;
+    font-size: 40px;
+    color: #FFF;
+}
+
+.yellowText{
+    font-weight: 300;
+    font-size: 24px;
+    color: #FFE900;
+}
+
+.middlePageText{
+    margin: auto;
+    width: 1000px;
+    max-width: 90vw;
+    font-weight: 700;
+    font-size: 16px;
+    text-align: center;
+}
+
+.description{
+    display: flex;
+    justify-content: center;
+    padding: 50px 200px;
+    gap: 100px;
+}
+
+.descriptionCard{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+    height: 400px;
+    border-radius: 50px;
+    border: 1px solid #046865;
+    background-color: #21A0A0;
+}
+
+.descriptionHead{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 90px;
+    border-radius: 50px 50px 0 0;
+    background-color: #FFF480;
+}
+
+.descriptionHead p{
+    font-weight: 600;
+    font-size: 40px;
+}
+
+.technologies{
+    width: 310px;
+    height: 300px;
+    padding: 20px 0px;
+    font-size: 20px;
+}

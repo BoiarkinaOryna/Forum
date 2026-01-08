@@ -1,0 +1,28 @@
+footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 10px;
+    gap: 20px;
+    background: linear-gradient(180deg, #FFFFFF 0%, #21A0A0 100%);
+}
+
+.footerTopText{
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.icons{
+    display: flex;
+    gap: 10px;
+}
+
+.icon{
+    width: 60px;
+    height: 60px;
+    background-color: #FFF480;
+}
+
+.footerBottomText{
+    text-align: center;
+}
